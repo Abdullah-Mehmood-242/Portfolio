@@ -30,12 +30,13 @@ export default function Footer() {
           <a href="#hero" className={styles.logo}>
             A.M.
           </a>
-          <p className={styles.tagline}>Data Science & Machine Learning</p>
+          <p className={styles.tagline}>AI Engineer</p>
         </div>
 
         {/* ── Quick Nav Links ── */}
         <nav className={styles.nav} aria-label="Footer navigation">
           <a href="#about">About</a>
+          <a href="#experience">Experience</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>

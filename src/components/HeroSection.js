@@ -3,8 +3,8 @@
  *
  * Displays:
  * - "A.M." as the primary brand moniker
- * - "Data Science & Machine Learning" sub-headline
- * - CTA buttons: GitHub, LinkedIn, Download CV
+ * - "AI Engineer" sub-headline
+ * - CTA buttons: GitHub, LinkedIn, Fiverr, Download Resume
  * - Three.js NeuralBackground canvas behind all content
  */
 'use client';
@@ -41,15 +41,12 @@ export default function HeroSection() {
         <h1 className={styles.name}>
           Abdullah<span className={styles.nameSpacer}> </span>Mehmood
         </h1>
-        <p className={styles.headline}>
-          Data Science <span className={styles.ampersand}>&</span> Machine
-          Learning
-        </p>
+        <p className={styles.headline}>AI Engineer</p>
 
         {/* Brief tagline */}
         <p className={styles.tagline}>
-          Building intelligent systems with rigorous mathematical modeling,
-          deep learning architectures, and production-grade ML pipelines.
+          Building scalable, secure enterprise AI applications and predictive
+          models with Deep Learning, LLMs, and robust RAG pipelines.
         </p>
 
         {/* CTA Buttons */}
@@ -93,15 +90,7 @@ export default function HeroSection() {
             <Download size={18} />
             Download Resume
           </a>
-          <a
-            href="/Abdullah_Mehmood_CV.pdf"
-            download
-            className="btn btn-ghost"
-            id="hero-cv-btn"
-          >
-            <Download size={18} />
-            Download CV
-          </a>
+
         </div>
       </div>
 

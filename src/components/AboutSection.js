@@ -2,10 +2,10 @@
  * AboutSection — Professional narrative about Abdullah's career trajectory.
  *
  * Highlights:
- * - Technical pivot from mobile development → ML/Data Science
+ * - AI Engineer specializing in Deep Learning, LLMs, and RAG pipelines
  * - Education: BSCS from University of Lahore (3.58 CGPA)
- * - Current focus on local ML workflows, mathematical modeling, operations research
- * - Certifications in cybersecurity
+ * - Current focus on scalable enterprise AI, LangChain, and backend model integration
+ * - Certifications in Python, cybersecurity
  */
 'use client';
 
@@ -14,8 +14,6 @@ import {
   BrainCircuit,
   ShieldCheck,
   Trophy,
-  Code2,
-  ArrowRight,
 } from 'lucide-react';
 import SectionHeading from './SectionHeading';
 import ScrollReveal from './ScrollReveal';
@@ -32,22 +30,22 @@ const EDUCATION = {
 
 const CERTIFICATIONS = [
   {
+    title: 'Python Bootcamp',
+    issuer: 'CodeWithHarry',
+    date: 'Aug 2026',
+    credential: '',
+  },
+  {
     title: 'Certified Ethical Hacking (v12) Specialization',
     issuer: 'LearnKartS / Coursera',
     date: 'Aug 2025',
     credential: 'D5WSTUQ34AGF',
   },
   {
-    title: 'Defronix Certified Junior Security Practitioner (DCjSP)',
+    title: 'Junior Security Practitioner (DCjSP)',
     issuer: 'Defronix Cyber Security',
     date: 'Oct 2025',
     credential: 'DCJSP1353',
-  },
-  {
-    title: 'Advanced Cybersecurity',
-    issuer: 'LearnKartS / Coursera',
-    date: 'Aug 2025',
-    credential: '6N5QMGA78YFL',
   },
 ];
 
@@ -57,7 +55,7 @@ export default function AboutSection() {
       <div className="container">
         <SectionHeading
           title="About"
-          subtitle="From mobile apps to machine intelligence"
+          subtitle="Engineering intelligent systems at scale"
         />
 
         <div className={styles.grid}>
@@ -67,12 +65,12 @@ export default function AboutSection() {
               <div className={styles.narrativeIcon}>
                 <BrainCircuit size={28} />
               </div>
-              <h3>The Pivot</h3>
+              <h3>AI Engineer</h3>
               <p>
-                While my early software engineering footprint began with mobile application development, my career and technical focus are exclusively dedicated to Data Science and Machine Learning.
+                AI Engineer with a strong foundation in Deep Learning, Large Language Models (LLMs) and System Security. Specializing in Retrieval-Augmented Generation (RAG) pipelines, LangChain architectures, and backend model integration.
               </p>
               <p>
-                Operating professionally as A.M., I specialize in Time Series Forecasting, Computer Vision, and Operations Research. My core competency lies in architecting predictive models and decision-support systems that solve complex data problems. Whether engineering LSTM models for cryptocurrency volatility, designing CNNs for precise disease detection, or utilizing operations research for retail inventory optimization, my focus is strictly on transforming raw data into rigorous, actionable intelligence. I build the mathematical logic and robust machine learning pipelines that drive intelligent systems.
+                Focused on building scalable, secure enterprise AI applications and predictive machine learning models. Whether engineering RAG pipelines for enterprise assistants, deploying AI microservices with FastAPI, or designing LSTM and CNN architectures for forecasting and computer vision, my work bridges cutting-edge ML research with production-ready systems.
               </p>
             </div>
           </ScrollReveal>

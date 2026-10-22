@@ -2,13 +2,14 @@
  * Home Page — Single-page portfolio composition.
  *
  * Assembles all section components into one scrollable page:
- * Hero → About → Skills → Projects → Contact → Footer
+ * Hero → About → Experience → Skills → Projects → Contact → Footer
  *
  * The Navbar is fixed and sits above all content.
  */
 import Navbar from '../components/Navbar';
 import HeroSection from '../components/HeroSection';
 import AboutSection from '../components/AboutSection';
+import ExperienceSection from '../components/ExperienceSection';
 import SkillsSection from '../components/SkillsSection';
 import ProjectsSection from '../components/ProjectsSection';
 import ContactSection from '../components/ContactSection';
@@ -24,6 +25,7 @@ export default function Home() {
       <main>
         <HeroSection />
         <AboutSection />
+        <ExperienceSection />
         <SkillsSection />
         <ProjectsSection />
         <ContactSection />

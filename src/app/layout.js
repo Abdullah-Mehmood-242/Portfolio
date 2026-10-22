@@ -6,32 +6,34 @@ import './globals.css';
 
 /* ── SEO & Open Graph Metadata ── */
 export const metadata = {
-  title: 'A.M. | Abdullah Mehmood — Data Science & Machine Learning',
+  title: 'A.M. | Abdullah Mehmood — AI Engineer',
   description:
-    'Portfolio of Abdullah Mehmood — Data Science practitioner specializing in Machine Learning, Deep Learning (LSTM, CNN), Computer Vision, and Operations Research. BSCS graduate from University of Lahore.',
+    'Portfolio of Abdullah Mehmood — AI Engineer specializing in Deep Learning, Large Language Models (LLMs), RAG pipelines, and System Security. BSCS graduate from University of Lahore.',
   keywords: [
     'Abdullah Mehmood',
-    'Data Science',
-    'Machine Learning',
+    'AI Engineer',
     'Deep Learning',
-    'LSTM',
-    'CNN',
+    'Large Language Models',
+    'LLMs',
+    'RAG',
+    'LangChain',
+    'FastAPI',
     'Computer Vision',
     'Portfolio',
     'Python',
   ],
   authors: [{ name: 'Abdullah Mehmood' }],
   openGraph: {
-    title: 'A.M. | Abdullah Mehmood — Data Science & Machine Learning',
+    title: 'A.M. | Abdullah Mehmood — AI Engineer',
     description:
-      'Data Science practitioner focused on ML workflows, mathematical modeling, and operations research.',
+      'AI Engineer specializing in Deep Learning, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG) pipelines.',
     type: 'website',
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'A.M. | Abdullah Mehmood',
-    description: 'Data Science & Machine Learning Portfolio',
+    description: 'AI Engineer Portfolio',
   },
   robots: {
     index: true,

@@ -1,11 +1,10 @@
 /**
- * SkillsSection — Skills matrix grouped by category.
+ * SkillsSection — Skills matrix grouped by category matching resume technical skills.
  *
  * Groups:
- * 1. Core Programming Languages: Python, Kotlin, Java, C++, Dart
- * 2. ML & Deep Learning: LSTM, CNN, Computer Vision, Time Series Forecasting,
- *    Operations Research, Grad-CAM, SHAP
- * 3. Infrastructure & Tools: Git, GitHub, Docker, Linux, Firebase, W&B
+ * 1. Languages & Frameworks: Python, FastAPI, LangChain, LangGraph, TensorFlow, PyTorch, Scikit-Learn
+ * 2. AI & Domains: Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Computer Vision, Secure AI
+ * 3. Tools & Infrastructure: Docker, Git, GitHub, Linux
  */
 'use client';
 
@@ -17,39 +16,35 @@ import styles from './SkillsSection.module.css';
 /* ── Skill Groups Data ── */
 const SKILL_GROUPS = [
   {
-    title: 'Core Languages',
+    title: 'Languages & Frameworks',
     icon: <Code2 size={20} />,
-    skills: ['Python', 'Kotlin', 'Java', 'C++', 'Dart'],
-  },
-  {
-    title: 'ML & Deep Learning',
-    icon: <Brain size={20} />,
     skills: [
-      'LSTM',
-      'CNN',
-      'Computer Vision',
-      'Time Series Forecasting',
-      'Operations Research',
-      'Grad-CAM',
-      'SHAP',
-      'NLP',
+      'Python',
+      'FastAPI',
+      'LangChain',
+      'LangGraph',
       'TensorFlow',
       'PyTorch',
+      'Scikit-Learn',
     ],
   },
   {
-    title: 'Infrastructure & Tools',
+    title: 'AI & Domains',
+    icon: <Brain size={20} />,
+    skills: [
+      'Large Language Models (LLMs)',
+      'Retrieval-Augmented Generation (RAG)',
+      'Computer Vision',
+      'Secure AI',
+    ],
+  },
+  {
+    title: 'Tools & Infrastructure',
     icon: <Settings size={20} />,
     skills: [
       'Git',
       'GitHub',
-      'Docker',
       'Linux',
-      'Firebase',
-      'Weights & Biases',
-      'Pandas',
-      'NumPy',
-      'scikit-learn',
     ],
   },
 ];
@@ -78,7 +73,7 @@ export default function SkillsSection() {
                   {group.skills.map((skill, skillIdx) => (
                     <span
                       key={skill}
-                      className="glass-pill"
+                      className={`glass-pill ${styles.skillPill}`}
                       style={{
                         animationDelay: `${skillIdx * 50}ms`,
                       }}
